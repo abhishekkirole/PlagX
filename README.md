@@ -105,7 +105,7 @@ Contributions are welcome! Please open an issue or submit a pull request for any
 
 ## 📬 Contact
 
-For any questions or inquiries, please contact [Himanshu Mahajan](https://www.linkedin.com/in/himanshu138).
+For any questions or inquiries, please contact [Abhishek Kirole].
 
 ## 🔖 Tags
 
